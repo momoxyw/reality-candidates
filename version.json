@@ -1,1 +1,8 @@
 
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "candidates_file": "candidates.json",
+  "sha256": "ea45cff67d077c73a3376fcf9b12c0b2bd491d988e862ef9bf7e7867c7c4960b"
+}
