@@ -1,1 +1,6 @@
-
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23T00:00:00Z",
+  "description": "VLESS Reality candidate domains. Only add domains after manual review and compatibility testing.",
+  "candidates": []
+}
